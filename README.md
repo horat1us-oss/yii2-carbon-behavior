@@ -1,6 +1,9 @@
 # Yii2 Carbon Behavior
-[![Test & Lint](https://github.com/horat1us-oss/yii2-carbon-behavior/actions/workflows/php.yml/badge.svg)](https://github.com/horat1us-oss/yii2-carbon-behavior/actions/workflows/php.yml)
-[![codecov](https://codecov.io/gh/Horat1us/yii2-carbon-behavior/branch/master/graph/badge.svg)](https://codecov.io/gh/Horat1us/yii2-carbon-behavior)
+[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-carbon-behavior/version)](https://packagist.org/packages/horat1us/yii2-carbon-behavior)
+[![Total Downloads](https://poser.pugx.org/horat1us/yii2-carbon-behavior/downloads)](https://packagist.org/packages/horat1us/yii2-carbon-behavior)
+[![Test & Lint](https://github.com/horat1us-oss/yii2-carbon-behavior/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-carbon-behavior/actions/workflows/php.yml)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-carbon-behavior/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-carbon-behavior)
+[![License](https://poser.pugx.org/horat1us/yii2-carbon-behavior/license)](https://packagist.org/packages/horat1us/yii2-carbon-behavior)
 
 Behavior to generate timestamps (created_at, updated_at etc.) using 
 [Carbon instance](https://github.com/briannesbitt/Carbon).
